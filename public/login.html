@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopWave - Login</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="/" class="logo">ShopWave</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/cart.html">Cart <span class="cart-count" id="cartCount">0</span></a>
+      <a href="/orders.html">Orders</a>
+      <span id="authLinks">
+        <a href="/login.html">Login</a>
+        <a href="/register.html">Register</a>
+      </span>
+      <span id="userInfo" class="hidden">
+        <span id="userName"></span>
+        <a href="#" id="logoutBtn">Logout</a>
+      </span>
+    </div>
+  </nav>
+
+  <div class="form-card">
+    <h2>Login</h2>
+    <div class="error" id="loginError"></div>
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+      </div>
+      <button type="submit" class="btn btn-primary">Login</button>
+    </form>
+    <div class="switch-link">Don't have an account? <a href="/register.html">Register</a></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>

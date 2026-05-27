@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopWave - Home</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="/" class="logo">ShopWave</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/cart.html">Cart <span class="cart-count" id="cartCount">0</span></a>
+      <a href="/orders.html">Orders</a>
+      <span id="authLinks">
+        <a href="/login.html">Login</a>
+        <a href="/register.html">Register</a>
+      </span>
+      <span id="userInfo" class="hidden">
+        <span id="userName"></span>
+        <a href="#" id="logoutBtn">Logout</a>
+      </span>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1 class="section-title">Featured Products</h1>
+    <div class="products-grid" id="productsGrid">
+      <div class="empty-state"><h3>Loading products...</h3></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/js/auth.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>
