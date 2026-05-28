@@ -2,7 +2,6 @@
 
 A full-stack e-commerce web application built with **Express.js** and **SQLite**.
 
-**Live demo** — run locally on `http://localhost:3000`
 
 ## Features
 
@@ -33,7 +32,6 @@ npm run seed   # populate database with 12 sample products
 npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## API Endpoints
 
